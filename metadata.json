@@ -1,0 +1,5 @@
+{
+  "name": "MessMate BDT",
+  "description": "A comprehensive mess management application tailored for Bangladesh, featuring meal rate calculations, fixed bill splitting, expense tracking, and monthly evaluations.",
+  "requestFramePermissions": []
+}
